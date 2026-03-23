@@ -29,12 +29,10 @@ Focused on architecting and engineering scalable, maintainable, and production-r
 
 ### 📁 Current Ventures
 
-*   **Software Engineer** at [SaralGroups](https://www.saralgroups.com/)  
-    *Developing and scaling core platform services and infrastructure.*
+*   **Co Founder & Core Contributor** at [Saral LMS](https://saralgroups.com/)  
+    *Building a modern, learner-first learning management system to make education simple and accessible through “Saral” experiences, focusing on strong architecture and intuitive user experience.*
 
-*   **Founder & Core Contributor** at [Saral Events](https://events.saralgroups.com/)  
-    *Building a modern, organiser-first event management platform from the ground up, with an emphasis on architecture and user experience.*
-
+    
 ---
 
 ### 📈 GitHub Metrics
