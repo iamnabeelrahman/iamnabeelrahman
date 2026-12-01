@@ -25,13 +25,6 @@ Focused on architecting and engineering scalable, maintainable, and production-r
 **Infrastructure & DevOps:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 
----
-
-### 📁 Current Ventures
-
-*   **Co Founder & Core Contributor** at [Saral LMS](https://saralgroups.com/)  
-    *Building a modern, learner-first learning management system to make education simple and accessible through “Saral” experiences, focusing on strong architecture and intuitive user experience.*
-
     
 ---
 
