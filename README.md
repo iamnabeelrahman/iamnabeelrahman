@@ -4,6 +4,10 @@
 
 Focused on architecting and engineering scalable, maintainable, and production-ready systems. I believe in clean abstractions, pragmatic solutions, and building for the long term.
 
+Beyond application development, I'm interested in understanding how things work under the hood  from database internals and system design to distributed systems and AI engineering.
+
+Currently exploring **Rust, Data Structures & Algorithms, and AI Engineering.**
+
 > "Code that scales. Systems that last. Work that matters."
 
 ---
@@ -36,11 +40,23 @@ Focused on architecting and engineering scalable, maintainable, and production-r
     
 ---
 
+### 🔭 What I'm Interested In
+
+- **Backend Engineering:** API design, database architecture, multi-tenant systems, and scalable backend services.
+- **System Design:** Distributed systems, caching, concurrency, and understanding architectural trade-offs.
+- **Systems Programming:** Learning Rust and exploring how software works closer to the hardware.
+- **AI Engineering:** LLM applications, Retrieval-Augmented Generation (RAG), and multi-agent systems.
+
+---
+
 ### 📈 GitHub Metrics
 
 |                                                                                                                             |                                                                                                                     |
 |-----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamnabeelrahman&layout=compact&theme=nightowl&hide_border=true)](https://github.com/iamnabeelrahman) | [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamnabeelrahman&show_icons=true&theme=nightowl&hide_border=true&hide_title=true)](https://github.com/iamnabeelrahman) |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=iamnabeelrahman&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnabeelrahman&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
 
 ---
 
@@ -48,8 +64,8 @@ Focused on architecting and engineering scalable, maintainable, and production-r
 
 *   **Email:** [nabeel.r.work@gmail.com](mailto:nabeel.r.work@gmail.com)
 *   **LinkedIn:** [/in/iamnabeelrahman](https://www.linkedin.com/in/iamnabeelrahman/)
-*   **Twitter:** [@IamNabeelRahman](https://x.com/IamNabeelRahman)
-
 ---
 
-<sub>Always open to discussing ambitious projects, complex problems, and potential collaborations.</sub>
+<p align="center">
+  <i>Interested in engineering, curious about how things work, and always building something.</i>
+</p>
